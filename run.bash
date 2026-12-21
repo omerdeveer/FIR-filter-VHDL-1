@@ -2,6 +2,7 @@
 set -e  # Exit immediately if any command fails
 
 # 1. Analyze (Compile) design and testbench using VHDL-2008
+ghdl -a --std=08 fir_pkg.vhd
 ghdl -a --std=08 design.vhd
 ghdl -a --std=08 testbench.vhd
 
